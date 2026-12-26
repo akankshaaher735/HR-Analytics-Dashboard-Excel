@@ -1,4 +1,4 @@
-# 📊 HR Analytics Dashboard | Excel
+# HR analytics dashboard for employee attrition and workforce analysis using Excel.
 
 ## 📌 Project Overview
 
