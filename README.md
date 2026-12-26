@@ -31,12 +31,12 @@ An interactive HR Analytics Dashboard was developed to transform raw employee da
 
 ## 📈 Key Performance Indicators (KPIs)
 
-| **KPI Metric** | **Dashboard Value** |
-
-| 👥 Total Employees ----------|**1,470** |
-| 📉 Attrition Rate -----------|**16.12%** |
-| 💰 Average Monthly Income ---|**6,502.93** |
-| ⭐ Average Job Satisfaction---|**2.73 / 4** |
+| KPI Metric | Dashboard Value |
+|---|---:|
+| Total Employees | 1,470 |
+| Attrition Rate | 16.12% |
+| Average Monthly Income | 6,502.93 |
+| Average Job Satisfaction | 2.73 / 4 |
 
 ## 📋 Dashboard Analysis
 The dashboard includes the following analysis:
